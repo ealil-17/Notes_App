@@ -1,0 +1,348 @@
+-- Merging decision tree log ---
+application
+INJECTED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:2:5-33:19
+MERGED from [:image_picker_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/image_picker_android/intermediates/merged_manifest/release/AndroidManifest.xml:10:5-34:19
+MERGED from [:image_picker_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/image_picker_android/intermediates/merged_manifest/release/AndroidManifest.xml:10:5-34:19
+MERGED from [androidx.window:window:1.0.0-beta04] /home/ealil/.gradle/caches/transforms-3/00c147bcc2b52a913f7adcd62ab59b01/transformed/jetified-window-1.0.0-beta04/AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.window:window:1.0.0-beta04] /home/ealil/.gradle/caches/transforms-3/00c147bcc2b52a913f7adcd62ab59b01/transformed/jetified-window-1.0.0-beta04/AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.core:core:1.13.1] /home/ealil/.gradle/caches/transforms-3/ae4cd4a1b95f00f5d77911a3f55061b0/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /home/ealil/.gradle/caches/transforms-3/ae4cd4a1b95f00f5d77911a3f55061b0/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/ealil/.gradle/caches/transforms-3/26b728f736cf4153464a8eb6d35f419f/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/ealil/.gradle/caches/transforms-3/26b728f736cf4153464a8eb6d35f419f/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/ealil/.gradle/caches/transforms-3/1a26523a6a1e7e2c5e71b667c5d8b1c0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/ealil/.gradle/caches/transforms-3/1a26523a6a1e7e2c5e71b667c5d8b1c0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /home/ealil/.gradle/caches/transforms-3/ae4cd4a1b95f00f5d77911a3f55061b0/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:label
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:3:9-33
+	android:icon
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:5:9-43
+	android:name
+		INJECTED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:4:9-42
+manifest
+ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:1:1-45:12
+INJECTED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:1:1-45:12
+INJECTED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:1:1-45:12
+INJECTED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:1:1-45:12
+MERGED from [:file_picker] /home/ealil/Desktop/SEM V/MAD/notesapp/build/file_picker/intermediates/merged_manifest/release/AndroidManifest.xml:2:1-21:12
+MERGED from [:image_picker_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/image_picker_android/intermediates/merged_manifest/release/AndroidManifest.xml:2:1-36:12
+MERGED from [:flutter_plugin_android_lifecycle] /home/ealil/Desktop/SEM V/MAD/notesapp/build/flutter_plugin_android_lifecycle/intermediates/merged_manifest/release/AndroidManifest.xml:2:1-9:12
+MERGED from [:flutter_secure_storage] /home/ealil/Desktop/SEM V/MAD/notesapp/build/flutter_secure_storage/intermediates/merged_manifest/release/AndroidManifest.xml:2:1-11:12
+MERGED from [:path_provider_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/path_provider_android/intermediates/merged_manifest/release/AndroidManifest.xml:2:1-9:12
+MERGED from [:shared_preferences_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/shared_preferences_android/intermediates/merged_manifest/release/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.window:window-java:1.0.0-beta04] /home/ealil/.gradle/caches/transforms-3/bc267f8368c7b4518a194132a98c4f7b/transformed/jetified-window-java-1.0.0-beta04/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.window:window:1.0.0-beta04] /home/ealil/.gradle/caches/transforms-3/00c147bcc2b52a913f7adcd62ab59b01/transformed/jetified-window-1.0.0-beta04/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.fragment:fragment:1.1.0] /home/ealil/.gradle/caches/transforms-3/561d7d4b02a115f698096fefa4f90942/transformed/fragment-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.9.1] /home/ealil/.gradle/caches/transforms-3/aa0cbc030925b4ca0a3a8b45a203ab0a/transformed/jetified-activity-1.9.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/ealil/.gradle/caches/transforms-3/9f900e41ea9a89f975415fcac05f2ff1/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /home/ealil/.gradle/caches/transforms-3/8bc71f19983923f31081ce0238dd3107/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] /home/ealil/.gradle/caches/transforms-3/673272e824444b54d999e2cef07fccdc/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /home/ealil/.gradle/caches/transforms-3/bd7098bd5ccd10e2605c35613fd4b509/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /home/ealil/.gradle/caches/transforms-3/948d2ab52656db26b3a4795f470c4a05/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /home/ealil/.gradle/caches/transforms-3/197af612753b5fc0765eea836fef916d/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /home/ealil/.gradle/caches/transforms-3/fb4eb01a219974b865f2cf446c4b3e75/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.1] /home/ealil/.gradle/caches/transforms-3/ab91c913ab1fe26d5f640d25773b8152/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.13.1] /home/ealil/.gradle/caches/transforms-3/ae4cd4a1b95f00f5d77911a3f55061b0/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /home/ealil/.gradle/caches/transforms-3/10f7f9eed6133e2f4ba952db72985cc0/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/ealil/.gradle/caches/transforms-3/2649e445672a0ea6d9c4b27c66ec59d3/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences:1.0.0] /home/ealil/.gradle/caches/transforms-3/d676093f5f8f9f1e9336f843a1c1ae13/transformed/jetified-datastore-preferences-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.datastore:datastore:1.0.0] /home/ealil/.gradle/caches/transforms-3/a2773519b0cf7ada8e7e903c7fac6aa5/transformed/jetified-datastore-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] /home/ealil/.gradle/caches/transforms-3/3b84f157128cd390b2fd4ea822dcf936/transformed/jetified-security-crypto-1.1.0-alpha06/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /home/ealil/.gradle/caches/transforms-3/61ae58db518ec5ef062ce86887f4e0c6/transformed/exifinterface-1.3.7/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/ealil/.gradle/caches/transforms-3/26b728f736cf4153464a8eb6d35f419f/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /home/ealil/.gradle/caches/transforms-3/bd357ead0e31d5d380b88163d561dd32/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/ealil/.gradle/caches/transforms-3/1a26523a6a1e7e2c5e71b667c5d8b1c0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/ealil/.gradle/caches/transforms-3/517e012d9ce6b8bd3f0f943b4e15eb82/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/ealil/.gradle/caches/transforms-3/c1d1b90fb0af5a37d7b9824f5eff80e0/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/ealil/.gradle/caches/transforms-3/44d066790c81963e4c67251bfb6c2fff/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+INJECTED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:1:1-45:12
+INJECTED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:1:1-45:12
+INJECTED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:1:1-45:12
+	package
+		INJECTED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:1:1-45:12
+		INJECTED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:1:1-45:12
+		INJECTED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:1:1-45:12
+		INJECTED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:1:11-69
+queries
+ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:39:5-44:15
+MERGED from [:file_picker] /home/ealil/Desktop/SEM V/MAD/notesapp/build/file_picker/intermediates/merged_manifest/release/AndroidManifest.xml:13:5-19:15
+MERGED from [:file_picker] /home/ealil/Desktop/SEM V/MAD/notesapp/build/file_picker/intermediates/merged_manifest/release/AndroidManifest.xml:13:5-19:15
+intent#action:name:android.intent.action.PROCESS_TEXT+data:mimeType:text/plain
+ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:40:9-43:18
+action#android.intent.action.PROCESS_TEXT
+ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:41:13-72
+	android:name
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:41:21-70
+data
+ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:42:13-50
+	android:mimeType
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:42:19-48
+uses-sdk
+INJECTED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml
+INJECTED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml
+MERGED from [:file_picker] /home/ealil/Desktop/SEM V/MAD/notesapp/build/file_picker/intermediates/merged_manifest/release/AndroidManifest.xml:5:5-7:41
+MERGED from [:file_picker] /home/ealil/Desktop/SEM V/MAD/notesapp/build/file_picker/intermediates/merged_manifest/release/AndroidManifest.xml:5:5-7:41
+MERGED from [:image_picker_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/image_picker_android/intermediates/merged_manifest/release/AndroidManifest.xml:6:5-8:41
+MERGED from [:image_picker_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/image_picker_android/intermediates/merged_manifest/release/AndroidManifest.xml:6:5-8:41
+MERGED from [:flutter_plugin_android_lifecycle] /home/ealil/Desktop/SEM V/MAD/notesapp/build/flutter_plugin_android_lifecycle/intermediates/merged_manifest/release/AndroidManifest.xml:5:5-7:41
+MERGED from [:flutter_plugin_android_lifecycle] /home/ealil/Desktop/SEM V/MAD/notesapp/build/flutter_plugin_android_lifecycle/intermediates/merged_manifest/release/AndroidManifest.xml:5:5-7:41
+MERGED from [:flutter_secure_storage] /home/ealil/Desktop/SEM V/MAD/notesapp/build/flutter_secure_storage/intermediates/merged_manifest/release/AndroidManifest.xml:6:5-9:53
+MERGED from [:flutter_secure_storage] /home/ealil/Desktop/SEM V/MAD/notesapp/build/flutter_secure_storage/intermediates/merged_manifest/release/AndroidManifest.xml:6:5-9:53
+MERGED from [:path_provider_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/path_provider_android/intermediates/merged_manifest/release/AndroidManifest.xml:5:5-7:41
+MERGED from [:path_provider_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/path_provider_android/intermediates/merged_manifest/release/AndroidManifest.xml:5:5-7:41
+MERGED from [:shared_preferences_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/shared_preferences_android/intermediates/merged_manifest/release/AndroidManifest.xml:5:5-7:41
+MERGED from [:shared_preferences_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/shared_preferences_android/intermediates/merged_manifest/release/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.window:window-java:1.0.0-beta04] /home/ealil/.gradle/caches/transforms-3/bc267f8368c7b4518a194132a98c4f7b/transformed/jetified-window-java-1.0.0-beta04/AndroidManifest.xml:19:5-21:41
+MERGED from [androidx.window:window-java:1.0.0-beta04] /home/ealil/.gradle/caches/transforms-3/bc267f8368c7b4518a194132a98c4f7b/transformed/jetified-window-java-1.0.0-beta04/AndroidManifest.xml:19:5-21:41
+MERGED from [androidx.window:window:1.0.0-beta04] /home/ealil/.gradle/caches/transforms-3/00c147bcc2b52a913f7adcd62ab59b01/transformed/jetified-window-1.0.0-beta04/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.0.0-beta04] /home/ealil/.gradle/caches/transforms-3/00c147bcc2b52a913f7adcd62ab59b01/transformed/jetified-window-1.0.0-beta04/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.1.0] /home/ealil/.gradle/caches/transforms-3/561d7d4b02a115f698096fefa4f90942/transformed/fragment-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.1.0] /home/ealil/.gradle/caches/transforms-3/561d7d4b02a115f698096fefa4f90942/transformed/fragment-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.9.1] /home/ealil/.gradle/caches/transforms-3/aa0cbc030925b4ca0a3a8b45a203ab0a/transformed/jetified-activity-1.9.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.1] /home/ealil/.gradle/caches/transforms-3/aa0cbc030925b4ca0a3a8b45a203ab0a/transformed/jetified-activity-1.9.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/ealil/.gradle/caches/transforms-3/9f900e41ea9a89f975415fcac05f2ff1/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/ealil/.gradle/caches/transforms-3/9f900e41ea9a89f975415fcac05f2ff1/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/ealil/.gradle/caches/transforms-3/8bc71f19983923f31081ce0238dd3107/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/ealil/.gradle/caches/transforms-3/8bc71f19983923f31081ce0238dd3107/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/ealil/.gradle/caches/transforms-3/673272e824444b54d999e2cef07fccdc/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/ealil/.gradle/caches/transforms-3/673272e824444b54d999e2cef07fccdc/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /home/ealil/.gradle/caches/transforms-3/bd7098bd5ccd10e2605c35613fd4b509/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /home/ealil/.gradle/caches/transforms-3/bd7098bd5ccd10e2605c35613fd4b509/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /home/ealil/.gradle/caches/transforms-3/948d2ab52656db26b3a4795f470c4a05/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /home/ealil/.gradle/caches/transforms-3/948d2ab52656db26b3a4795f470c4a05/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /home/ealil/.gradle/caches/transforms-3/197af612753b5fc0765eea836fef916d/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /home/ealil/.gradle/caches/transforms-3/197af612753b5fc0765eea836fef916d/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /home/ealil/.gradle/caches/transforms-3/fb4eb01a219974b865f2cf446c4b3e75/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /home/ealil/.gradle/caches/transforms-3/fb4eb01a219974b865f2cf446c4b3e75/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /home/ealil/.gradle/caches/transforms-3/ab91c913ab1fe26d5f640d25773b8152/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /home/ealil/.gradle/caches/transforms-3/ab91c913ab1fe26d5f640d25773b8152/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.13.1] /home/ealil/.gradle/caches/transforms-3/ae4cd4a1b95f00f5d77911a3f55061b0/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /home/ealil/.gradle/caches/transforms-3/ae4cd4a1b95f00f5d77911a3f55061b0/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /home/ealil/.gradle/caches/transforms-3/10f7f9eed6133e2f4ba952db72985cc0/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /home/ealil/.gradle/caches/transforms-3/10f7f9eed6133e2f4ba952db72985cc0/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/ealil/.gradle/caches/transforms-3/2649e445672a0ea6d9c4b27c66ec59d3/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/ealil/.gradle/caches/transforms-3/2649e445672a0ea6d9c4b27c66ec59d3/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences:1.0.0] /home/ealil/.gradle/caches/transforms-3/d676093f5f8f9f1e9336f843a1c1ae13/transformed/jetified-datastore-preferences-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.datastore:datastore-preferences:1.0.0] /home/ealil/.gradle/caches/transforms-3/d676093f5f8f9f1e9336f843a1c1ae13/transformed/jetified-datastore-preferences-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.datastore:datastore:1.0.0] /home/ealil/.gradle/caches/transforms-3/a2773519b0cf7ada8e7e903c7fac6aa5/transformed/jetified-datastore-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.datastore:datastore:1.0.0] /home/ealil/.gradle/caches/transforms-3/a2773519b0cf7ada8e7e903c7fac6aa5/transformed/jetified-datastore-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] /home/ealil/.gradle/caches/transforms-3/3b84f157128cd390b2fd4ea822dcf936/transformed/jetified-security-crypto-1.1.0-alpha06/AndroidManifest.xml:20:5-44
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] /home/ealil/.gradle/caches/transforms-3/3b84f157128cd390b2fd4ea822dcf936/transformed/jetified-security-crypto-1.1.0-alpha06/AndroidManifest.xml:20:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /home/ealil/.gradle/caches/transforms-3/61ae58db518ec5ef062ce86887f4e0c6/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /home/ealil/.gradle/caches/transforms-3/61ae58db518ec5ef062ce86887f4e0c6/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/ealil/.gradle/caches/transforms-3/26b728f736cf4153464a8eb6d35f419f/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/ealil/.gradle/caches/transforms-3/26b728f736cf4153464a8eb6d35f419f/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/ealil/.gradle/caches/transforms-3/bd357ead0e31d5d380b88163d561dd32/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/ealil/.gradle/caches/transforms-3/bd357ead0e31d5d380b88163d561dd32/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/ealil/.gradle/caches/transforms-3/1a26523a6a1e7e2c5e71b667c5d8b1c0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/ealil/.gradle/caches/transforms-3/1a26523a6a1e7e2c5e71b667c5d8b1c0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/ealil/.gradle/caches/transforms-3/517e012d9ce6b8bd3f0f943b4e15eb82/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/ealil/.gradle/caches/transforms-3/517e012d9ce6b8bd3f0f943b4e15eb82/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/ealil/.gradle/caches/transforms-3/c1d1b90fb0af5a37d7b9824f5eff80e0/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/ealil/.gradle/caches/transforms-3/c1d1b90fb0af5a37d7b9824f5eff80e0/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/ealil/.gradle/caches/transforms-3/44d066790c81963e4c67251bfb6c2fff/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/ealil/.gradle/caches/transforms-3/44d066790c81963e4c67251bfb6c2fff/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+INJECTED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml
+INJECTED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml
+	tools:overrideLibrary
+		ADDED from [:flutter_secure_storage] /home/ealil/Desktop/SEM V/MAD/notesapp/build/flutter_secure_storage/intermediates/merged_manifest/release/AndroidManifest.xml:9:9-50
+	android:targetSdkVersion
+		INJECTED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml
+		INJECTED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml
+		INJECTED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml
+activity#com.example.notesapp.MainActivity
+ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:6:9-27:20
+	android:launchMode
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:9:13-43
+	android:hardwareAccelerated
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:13:13-47
+	android:windowSoftInputMode
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:14:13-55
+	android:exported
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:8:13-36
+	android:configChanges
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:12:13-163
+	android:theme
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:11:13-47
+	android:taskAffinity
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:10:13-36
+	android:name
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:7:13-41
+meta-data#io.flutter.embedding.android.NormalTheme
+ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:19:13-22:17
+	android:resource
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:21:15-52
+	android:name
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:20:15-70
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:23:13-26:29
+action#android.intent.action.MAIN
+ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:24:17-68
+	android:name
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:24:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:25:17-76
+	android:name
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:25:27-74
+meta-data#flutterEmbedding
+ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:30:9-32:33
+	android:value
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:32:13-30
+	android:name
+		ADDED from /home/ealil/Desktop/SEM V/MAD/notesapp/android/app/src/main/AndroidManifest.xml:31:13-44
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from [:file_picker] /home/ealil/Desktop/SEM V/MAD/notesapp/build/file_picker/intermediates/merged_manifest/release/AndroidManifest.xml:9:5-11:38
+	android:maxSdkVersion
+		ADDED from [:file_picker] /home/ealil/Desktop/SEM V/MAD/notesapp/build/file_picker/intermediates/merged_manifest/release/AndroidManifest.xml:11:9-35
+	android:name
+		ADDED from [:file_picker] /home/ealil/Desktop/SEM V/MAD/notesapp/build/file_picker/intermediates/merged_manifest/release/AndroidManifest.xml:10:9-64
+intent#action:name:android.intent.action.GET_CONTENT+data:mimeType:*/*
+ADDED from [:file_picker] /home/ealil/Desktop/SEM V/MAD/notesapp/build/file_picker/intermediates/merged_manifest/release/AndroidManifest.xml:14:9-18:18
+action#android.intent.action.GET_CONTENT
+ADDED from [:file_picker] /home/ealil/Desktop/SEM V/MAD/notesapp/build/file_picker/intermediates/merged_manifest/release/AndroidManifest.xml:15:13-72
+	android:name
+		ADDED from [:file_picker] /home/ealil/Desktop/SEM V/MAD/notesapp/build/file_picker/intermediates/merged_manifest/release/AndroidManifest.xml:15:21-69
+provider#io.flutter.plugins.imagepicker.ImagePickerFileProvider
+ADDED from [:image_picker_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/image_picker_android/intermediates/merged_manifest/release/AndroidManifest.xml:11:9-19:20
+	android:grantUriPermissions
+		ADDED from [:image_picker_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/image_picker_android/intermediates/merged_manifest/release/AndroidManifest.xml:15:13-47
+	android:authorities
+		ADDED from [:image_picker_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/image_picker_android/intermediates/merged_manifest/release/AndroidManifest.xml:13:13-74
+	android:exported
+		ADDED from [:image_picker_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/image_picker_android/intermediates/merged_manifest/release/AndroidManifest.xml:14:13-37
+	android:name
+		ADDED from [:image_picker_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/image_picker_android/intermediates/merged_manifest/release/AndroidManifest.xml:12:13-82
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from [:image_picker_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/image_picker_android/intermediates/merged_manifest/release/AndroidManifest.xml:16:13-18:75
+	android:resource
+		ADDED from [:image_picker_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/image_picker_android/intermediates/merged_manifest/release/AndroidManifest.xml:18:17-72
+	android:name
+		ADDED from [:image_picker_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/image_picker_android/intermediates/merged_manifest/release/AndroidManifest.xml:17:17-67
+service#com.google.android.gms.metadata.ModuleDependencies
+ADDED from [:image_picker_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/image_picker_android/intermediates/merged_manifest/release/AndroidManifest.xml:21:9-33:19
+	android:enabled
+		ADDED from [:image_picker_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/image_picker_android/intermediates/merged_manifest/release/AndroidManifest.xml:23:13-36
+	android:exported
+		ADDED from [:image_picker_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/image_picker_android/intermediates/merged_manifest/release/AndroidManifest.xml:24:13-37
+	tools:ignore
+		ADDED from [:image_picker_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/image_picker_android/intermediates/merged_manifest/release/AndroidManifest.xml:25:13-40
+	android:name
+		ADDED from [:image_picker_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/image_picker_android/intermediates/merged_manifest/release/AndroidManifest.xml:22:13-78
+intent-filter#action:name:com.google.android.gms.metadata.MODULE_DEPENDENCIES
+ADDED from [:image_picker_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/image_picker_android/intermediates/merged_manifest/release/AndroidManifest.xml:26:13-28:29
+action#com.google.android.gms.metadata.MODULE_DEPENDENCIES
+ADDED from [:image_picker_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/image_picker_android/intermediates/merged_manifest/release/AndroidManifest.xml:27:17-94
+	android:name
+		ADDED from [:image_picker_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/image_picker_android/intermediates/merged_manifest/release/AndroidManifest.xml:27:25-91
+meta-data#photopicker_activity:0:required
+ADDED from [:image_picker_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/image_picker_android/intermediates/merged_manifest/release/AndroidManifest.xml:30:13-32:36
+	android:value
+		ADDED from [:image_picker_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/image_picker_android/intermediates/merged_manifest/release/AndroidManifest.xml:32:17-33
+	android:name
+		ADDED from [:image_picker_android] /home/ealil/Desktop/SEM V/MAD/notesapp/build/image_picker_android/intermediates/merged_manifest/release/AndroidManifest.xml:31:17-63
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.0.0-beta04] /home/ealil/.gradle/caches/transforms-3/00c147bcc2b52a913f7adcd62ab59b01/transformed/jetified-window-1.0.0-beta04/AndroidManifest.xml:25:9-27:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0-beta04] /home/ealil/.gradle/caches/transforms-3/00c147bcc2b52a913f7adcd62ab59b01/transformed/jetified-window-1.0.0-beta04/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0-beta04] /home/ealil/.gradle/caches/transforms-3/00c147bcc2b52a913f7adcd62ab59b01/transformed/jetified-window-1.0.0-beta04/AndroidManifest.xml:26:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.0.0-beta04] /home/ealil/.gradle/caches/transforms-3/00c147bcc2b52a913f7adcd62ab59b01/transformed/jetified-window-1.0.0-beta04/AndroidManifest.xml:28:9-30:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0-beta04] /home/ealil/.gradle/caches/transforms-3/00c147bcc2b52a913f7adcd62ab59b01/transformed/jetified-window-1.0.0-beta04/AndroidManifest.xml:30:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0-beta04] /home/ealil/.gradle/caches/transforms-3/00c147bcc2b52a913f7adcd62ab59b01/transformed/jetified-window-1.0.0-beta04/AndroidManifest.xml:29:13-51
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/ealil/.gradle/caches/transforms-3/ae4cd4a1b95f00f5d77911a3f55061b0/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /home/ealil/.gradle/caches/transforms-3/ae4cd4a1b95f00f5d77911a3f55061b0/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/ealil/.gradle/caches/transforms-3/ae4cd4a1b95f00f5d77911a3f55061b0/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#com.example.notesapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/ealil/.gradle/caches/transforms-3/ae4cd4a1b95f00f5d77911a3f55061b0/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /home/ealil/.gradle/caches/transforms-3/ae4cd4a1b95f00f5d77911a3f55061b0/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/ealil/.gradle/caches/transforms-3/ae4cd4a1b95f00f5d77911a3f55061b0/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/ealil/.gradle/caches/transforms-3/ae4cd4a1b95f00f5d77911a3f55061b0/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/ealil/.gradle/caches/transforms-3/ae4cd4a1b95f00f5d77911a3f55061b0/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#com.example.notesapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/ealil/.gradle/caches/transforms-3/ae4cd4a1b95f00f5d77911a3f55061b0/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/ealil/.gradle/caches/transforms-3/ae4cd4a1b95f00f5d77911a3f55061b0/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/ealil/.gradle/caches/transforms-3/26b728f736cf4153464a8eb6d35f419f/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/ealil/.gradle/caches/transforms-3/26b728f736cf4153464a8eb6d35f419f/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:25:13-67
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/ealil/.gradle/caches/transforms-3/4479e468418ef4da13abb8abd4615eef/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92

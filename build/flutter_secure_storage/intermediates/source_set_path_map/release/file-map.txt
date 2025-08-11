@@ -1,0 +1,13 @@
+com.it_nomads.fluttersecurestorage.flutter_secure_storage-jetified-window-1.0.0-beta04-0 /home/ealil/.gradle/caches/transforms-3/00c147bcc2b52a913f7adcd62ab59b01/transformed/jetified-window-1.0.0-beta04/res
+com.it_nomads.fluttersecurestorage.flutter_secure_storage-jetified-security-crypto-1.1.0-alpha06-1 /home/ealil/.gradle/caches/transforms-3/3b84f157128cd390b2fd4ea822dcf936/transformed/jetified-security-crypto-1.1.0-alpha06/res
+com.it_nomads.fluttersecurestorage.flutter_secure_storage-jetified-annotation-experimental-1.1.0-2 /home/ealil/.gradle/caches/transforms-3/50ef5fbc4a7c6fe655badfeaed32bb16/transformed/jetified-annotation-experimental-1.1.0/res
+com.it_nomads.fluttersecurestorage.flutter_secure_storage-core-1.6.0-3 /home/ealil/.gradle/caches/transforms-3/5e6546a3fa8679f173fb8f3e8219a1e3/transformed/core-1.6.0/res
+com.it_nomads.fluttersecurestorage.flutter_secure_storage-jetified-window-java-1.0.0-beta04-4 /home/ealil/.gradle/caches/transforms-3/bc267f8368c7b4518a194132a98c4f7b/transformed/jetified-window-java-1.0.0-beta04/res
+com.it_nomads.fluttersecurestorage.flutter_secure_storage-main-5 /home/ealil/.pub-cache/hosted/pub.dev/flutter_secure_storage-9.2.4/android/src/main/res
+com.it_nomads.fluttersecurestorage.flutter_secure_storage-release-6 /home/ealil/.pub-cache/hosted/pub.dev/flutter_secure_storage-9.2.4/android/src/release/res
+com.it_nomads.fluttersecurestorage.flutter_secure_storage-pngs-7 /home/ealil/Desktop/SEM V/MAD/notesapp/build/flutter_secure_storage/generated/res/pngs/release
+com.it_nomads.fluttersecurestorage.flutter_secure_storage-resValues-8 /home/ealil/Desktop/SEM V/MAD/notesapp/build/flutter_secure_storage/generated/res/resValues/release
+com.it_nomads.fluttersecurestorage.flutter_secure_storage-rs-9 /home/ealil/Desktop/SEM V/MAD/notesapp/build/flutter_secure_storage/generated/res/rs/release
+com.it_nomads.fluttersecurestorage.flutter_secure_storage-mergeReleaseResources-10 /home/ealil/Desktop/SEM V/MAD/notesapp/build/flutter_secure_storage/intermediates/incremental/release/mergeReleaseResources/merged.dir
+com.it_nomads.fluttersecurestorage.flutter_secure_storage-mergeReleaseResources-11 /home/ealil/Desktop/SEM V/MAD/notesapp/build/flutter_secure_storage/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+com.it_nomads.fluttersecurestorage.flutter_secure_storage-merged_res-12 /home/ealil/Desktop/SEM V/MAD/notesapp/build/flutter_secure_storage/intermediates/merged_res/release

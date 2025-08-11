@@ -1,0 +1,12 @@
+io.flutter.plugins.pathprovider.path_provider_android-jetified-window-1.0.0-beta04-0 /home/ealil/.gradle/caches/transforms-3/00c147bcc2b52a913f7adcd62ab59b01/transformed/jetified-window-1.0.0-beta04/res
+io.flutter.plugins.pathprovider.path_provider_android-jetified-annotation-experimental-1.1.0-1 /home/ealil/.gradle/caches/transforms-3/50ef5fbc4a7c6fe655badfeaed32bb16/transformed/jetified-annotation-experimental-1.1.0/res
+io.flutter.plugins.pathprovider.path_provider_android-core-1.6.0-2 /home/ealil/.gradle/caches/transforms-3/5e6546a3fa8679f173fb8f3e8219a1e3/transformed/core-1.6.0/res
+io.flutter.plugins.pathprovider.path_provider_android-jetified-window-java-1.0.0-beta04-3 /home/ealil/.gradle/caches/transforms-3/bc267f8368c7b4518a194132a98c4f7b/transformed/jetified-window-java-1.0.0-beta04/res
+io.flutter.plugins.pathprovider.path_provider_android-main-4 /home/ealil/.pub-cache/hosted/pub.dev/path_provider_android-2.2.10/android/src/main/res
+io.flutter.plugins.pathprovider.path_provider_android-release-5 /home/ealil/.pub-cache/hosted/pub.dev/path_provider_android-2.2.10/android/src/release/res
+io.flutter.plugins.pathprovider.path_provider_android-pngs-6 /home/ealil/Desktop/SEM V/MAD/notesapp/build/path_provider_android/generated/res/pngs/release
+io.flutter.plugins.pathprovider.path_provider_android-resValues-7 /home/ealil/Desktop/SEM V/MAD/notesapp/build/path_provider_android/generated/res/resValues/release
+io.flutter.plugins.pathprovider.path_provider_android-rs-8 /home/ealil/Desktop/SEM V/MAD/notesapp/build/path_provider_android/generated/res/rs/release
+io.flutter.plugins.pathprovider.path_provider_android-mergeReleaseResources-9 /home/ealil/Desktop/SEM V/MAD/notesapp/build/path_provider_android/intermediates/incremental/release/mergeReleaseResources/merged.dir
+io.flutter.plugins.pathprovider.path_provider_android-mergeReleaseResources-10 /home/ealil/Desktop/SEM V/MAD/notesapp/build/path_provider_android/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+io.flutter.plugins.pathprovider.path_provider_android-merged_res-11 /home/ealil/Desktop/SEM V/MAD/notesapp/build/path_provider_android/intermediates/merged_res/release
